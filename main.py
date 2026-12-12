@@ -2,7 +2,7 @@ from fastapi import FastAPI, status, HTTPException, Header, Depends
 from pydantic import BaseModel
 
 
-API_TOKEN = "123"
+API_TOKEN = "1234"
 
 
 def common_api_token(api_token: str):
